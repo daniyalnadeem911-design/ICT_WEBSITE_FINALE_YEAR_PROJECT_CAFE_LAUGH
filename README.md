@@ -4,6 +4,7 @@ it uses HTML, CSS, and a little bit of JavaScript
 ## Technologies Used
 - HTML
 - CSS
+- JavaScript
 ## Group Members
 1. Imama Zainab (26F-0041)
 2. Almas Fatima (26F-0022)
